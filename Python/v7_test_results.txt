@@ -1,0 +1,5 @@
+24 C80 targets, eight spectral orderings, 48 mono/stereo smoke tests; direct/early unchanged, late energy preserved within 1%.
+9 diffusion block-continuity checks, 9 PCM24 exports, invalid settings rejected.
+6 nodes: bypass 16.70x, diffusion 15.27x, CPU delta 9.3%
+8 nodes: bypass 9.61x, diffusion 9.13x, CPU delta 5.2%
+12 nodes: bypass 6.47x, diffusion 6.46x, CPU delta 0.2%

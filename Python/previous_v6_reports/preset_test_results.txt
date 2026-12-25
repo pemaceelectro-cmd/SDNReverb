@@ -1,0 +1,1 @@
+24 presets: schema, positions, mono/stereo DSP and target tonal ordering OK; 24 presets with fresh measured report

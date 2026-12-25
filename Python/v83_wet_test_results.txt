@@ -1,0 +1,8 @@
+ -60 dB: dry 0.999000, wet 0.001000
+ -20 dB: dry 0.900000, wet 0.100000
+  -6 dB: dry 0.498813, wet 0.501187
+   0 dB: dry 0.000000, wet 1.000000
+   6 dB: dry 0.000000, wet 1.995262
+  12 dB: dry 0.000000, wet 3.981072
+Full-wet endpoint, smooth transitions and block continuity: OK
+24 factory default direct gains analytically preserved.

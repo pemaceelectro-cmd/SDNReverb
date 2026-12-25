@@ -1,0 +1,9 @@
+8000 Hz: stationary maximum 0.997
+44100 Hz: stationary maximum 0.997003
+48000 Hz: stationary maximum 0.997005
+96000 Hz: stationary maximum 0.997003
+192000 Hz: stationary maximum 0.997003
+Octave center absolute error (dB), median V7.1 design / V8 design on same gains: 0.12170749841690548 3.7464122075595197e-13
+95th percentile: 2.4495641139575897 1.3075508984490286e-11
+High-band attenuation test, target/actual: [[0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.3]] [[0.8999999999998428, 0.9000000000006311, 0.9000000000003909, 0.9000000000001093, 0.900000000000071, 0.9000000000000103, 0.9000000000000026, 0.30000000000000004]]
+Selective absorption filter regression passed.

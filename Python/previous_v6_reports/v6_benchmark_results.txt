@@ -1,0 +1,10 @@
+ 6 Eco       30 links  18.94x
+ 6 Standard  30 links  16.27x
+ 6 High      30 links  16.43x
+ 8 Eco       40 links  14.62x
+ 8 Standard  56 links   9.07x
+ 8 High      56 links   9.59x
+12 Eco       60 links  10.28x
+12 Standard  84 links   6.14x
+12 High     132 links   4.48x
+All quality modes: finite, block invariant, symmetric topology.

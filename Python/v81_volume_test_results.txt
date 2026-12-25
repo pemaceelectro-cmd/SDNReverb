@@ -1,0 +1,1 @@
+GUI volume, live target, export settings and preset restore: PASS (Xvfb; no physical audio device)

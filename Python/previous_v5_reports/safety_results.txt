@@ -1,0 +1,34 @@
+Cathedral - Clear peak 0.5294
+Cathedral - Neutral peak 0.5731
+Cathedral - Warm peak 0.5754
+Chamber - Clear peak 0.5708
+Chamber - Neutral peak 0.6734
+Chamber - Warm peak 0.6901
+Chapel - Clear peak 0.6523
+Chapel - Neutral peak 0.786
+Chapel - Warm peak 0.8101
+Church - Clear peak 0.5777
+Church - Neutral peak 0.6596
+Church - Warm peak 0.6729
+Concert Hall - Clear peak 0.5008
+Concert Hall - Neutral peak 0.5519
+Concert Hall - Warm peak 0.5677
+Large Hall - Clear peak 0.5184
+Large Hall - Neutral peak 0.5676
+Large Hall - Warm peak 0.5759
+Small Room - Clear peak 0.5129
+Small Room - Neutral peak 0.6297
+Small Room - Warm peak 0.6461
+Studio - Clear peak 0.4456
+Studio - Neutral peak 0.4968
+Studio - Warm peak 0.5326
+Stress 6 Eco 1.280836582183838
+Stress 6 Standard 1.2808407545089722
+Stress 6 High 1.2808407545089722
+Stress 8 Eco 1.1843208074569702
+Stress 8 Standard 1.1711640357971191
+Stress 8 High 1.1711640357971191
+Stress 12 Eco 1.2283310890197754
+Stress 12 Standard 1.1857939958572388
+Stress 12 High 1.1491596698760986
+V5 validation and stress tests passed

@@ -1,0 +1,122 @@
+{
+  "Cathedral - Clear": {
+    "output_db": 1.0,
+    "reference_peak_unity": 0.35412582755088806,
+    "reference_peak_with_gain": 0.39733571365705106
+  },
+  "Cathedral - Neutral": {
+    "output_db": -3.0,
+    "reference_peak_unity": 0.5416287779808044,
+    "reference_peak_with_gain": 0.38344381007264267
+  },
+  "Cathedral - Warm": {
+    "output_db": -3.5,
+    "reference_peak_unity": 0.5695614814758301,
+    "reference_peak_with_gain": 0.3806629518257402
+  },
+  "Chamber - Clear": {
+    "output_db": -0.5,
+    "reference_peak_unity": 0.40680909156799316,
+    "reference_peak_with_gain": 0.3840525474667601
+  },
+  "Chamber - Neutral": {
+    "output_db": -4.0,
+    "reference_peak_unity": 0.6165074110031128,
+    "reference_peak_with_gain": 0.38898987889888315
+  },
+  "Chamber - Warm": {
+    "output_db": -4.5,
+    "reference_peak_unity": 0.641935408115387,
+    "reference_peak_with_gain": 0.38237662120518157
+  },
+  "Chapel - Clear": {
+    "output_db": -3.0,
+    "reference_peak_unity": 0.5551018118858337,
+    "reference_peak_with_gain": 0.3929819876285727
+  },
+  "Chapel - Neutral": {
+    "output_db": -7.5,
+    "reference_peak_unity": 0.9413475394248962,
+    "reference_peak_with_gain": 0.3969629658865782
+  },
+  "Chapel - Warm": {
+    "output_db": -8.0,
+    "reference_peak_unity": 0.9991421699523926,
+    "reference_peak_with_gain": 0.3977656622604284
+  },
+  "Church - Clear": {
+    "output_db": -0.5,
+    "reference_peak_unity": 0.41383257508277893,
+    "reference_peak_with_gain": 0.39068314346830846
+  },
+  "Church - Neutral": {
+    "output_db": -5.5,
+    "reference_peak_unity": 0.7452124953269958,
+    "reference_peak_with_gain": 0.3956217214156602
+  },
+  "Church - Warm": {
+    "output_db": -6.0,
+    "reference_peak_unity": 0.7825303077697754,
+    "reference_peak_with_gain": 0.39219420018063167
+  },
+  "Concert Hall - Clear": {
+    "output_db": 7.5,
+    "reference_peak_unity": 0.16588778793811798,
+    "reference_peak_with_gain": 0.39338193840682967
+  },
+  "Concert Hall - Neutral": {
+    "output_db": 2.0,
+    "reference_peak_unity": 0.3074929118156433,
+    "reference_peak_with_gain": 0.3871106406312963
+  },
+  "Concert Hall - Warm": {
+    "output_db": 0.5,
+    "reference_peak_unity": 0.3745999038219452,
+    "reference_peak_with_gain": 0.3967963435744496
+  },
+  "Large Hall - Clear": {
+    "output_db": 3.5,
+    "reference_peak_unity": 0.25787118077278137,
+    "reference_peak_with_gain": 0.3858360553514088
+  },
+  "Large Hall - Neutral": {
+    "output_db": -0.5,
+    "reference_peak_unity": 0.41156506538391113,
+    "reference_peak_with_gain": 0.3885424762750085
+  },
+  "Large Hall - Warm": {
+    "output_db": -1.0,
+    "reference_peak_unity": 0.4304291009902954,
+    "reference_peak_with_gain": 0.3836203400576655
+  },
+  "Small Room - Clear": {
+    "output_db": 4.5,
+    "reference_peak_unity": 0.23351925611495972,
+    "reference_peak_with_gain": 0.3920330654747856
+  },
+  "Small Room - Neutral": {
+    "output_db": -3.0,
+    "reference_peak_unity": 0.5385357737541199,
+    "reference_peak_with_gain": 0.381254130769279
+  },
+  "Small Room - Warm": {
+    "output_db": -1.5,
+    "reference_peak_unity": 0.45337149500846863,
+    "reference_peak_with_gain": 0.38146457326054434
+  },
+  "Studio - Clear": {
+    "output_db": 12.0,
+    "reference_peak_unity": 0.06722323596477509,
+    "reference_peak_with_gain": 0.26762052265386704
+  },
+  "Studio - Neutral": {
+    "output_db": 5.0,
+    "reference_peak_unity": 0.21548229455947876,
+    "reference_peak_with_gain": 0.38318772764306325
+  },
+  "Studio - Warm": {
+    "output_db": 5.5,
+    "reference_peak_unity": 0.2104167342185974,
+    "reference_peak_with_gain": 0.39635128982427836
+  }
+}

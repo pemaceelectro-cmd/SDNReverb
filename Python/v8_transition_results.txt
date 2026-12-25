@@ -1,0 +1,3 @@
+44100 Hz: five live decay transitions, finite output, peak 0.007317467126995325
+48000 Hz: five live decay transitions, finite output, peak 0.007668360602110624
+96000 Hz: five live decay transitions, finite output, peak 0.006421241443604231

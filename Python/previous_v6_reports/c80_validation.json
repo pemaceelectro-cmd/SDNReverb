@@ -1,0 +1,242 @@
+{
+  "Cathedral - Clear": {
+    "target": -3,
+    "before": 13.618983734231167,
+    "after": -2.9900705257589406,
+    "wet_only": -5.81167349555535,
+    "early_db": -12.804238743345856,
+    "direct_db": -21.17498523668222,
+    "late_db": 0.0,
+    "output_db": 0.5
+  },
+  "Cathedral - Neutral": {
+    "target": -5,
+    "before": 11.781464812982431,
+    "after": -4.988632401584823,
+    "wet_only": -7.38422171327289,
+    "early_db": -14.417635398322561,
+    "direct_db": -21.51608723865466,
+    "late_db": 0.0,
+    "output_db": -3.0
+  },
+  "Cathedral - Warm": {
+    "target": -7,
+    "before": 12.005721612931355,
+    "after": -6.985243007139584,
+    "wet_only": -9.00322043214972,
+    "early_db": -16.903273060121187,
+    "direct_db": -24.48057474869721,
+    "late_db": 0.0,
+    "output_db": -3.5
+  },
+  "Chamber - Clear": {
+    "target": 7,
+    "before": 29.346458511235788,
+    "after": 7.008314892019836,
+    "wet_only": 2.4373288761180807,
+    "early_db": -8.010105993058481,
+    "direct_db": -24.052501262417167,
+    "late_db": 0.0,
+    "output_db": -0.5
+  },
+  "Chamber - Neutral": {
+    "target": 5,
+    "before": 27.217264513214023,
+    "after": 5.010707156695357,
+    "wet_only": 1.7949218420004325,
+    "early_db": -9.10706917289234,
+    "direct_db": -24.893084793964572,
+    "late_db": 0.0,
+    "output_db": -4.0
+  },
+  "Chamber - Warm": {
+    "target": 3,
+    "before": 28.231064274100554,
+    "after": 3.0215981984115907,
+    "wet_only": 1.376550804884866,
+    "early_db": -12.276518165814377,
+    "direct_db": -30.266521648272025,
+    "late_db": 0.0,
+    "output_db": -4.5
+  },
+  "Chapel - Clear": {
+    "target": 2,
+    "before": 23.665111746578393,
+    "after": 2.012950698069196,
+    "wet_only": -0.4756043777803107,
+    "early_db": -9.963410270521921,
+    "direct_db": -25.10622782346127,
+    "late_db": 0.0,
+    "output_db": -3.0
+  },
+  "Chapel - Neutral": {
+    "target": 0,
+    "before": 21.45145989559579,
+    "after": 0.021716335676888313,
+    "wet_only": -1.3922231954822855,
+    "early_db": -12.095678081685765,
+    "direct_db": -26.82133654770135,
+    "late_db": 0.0,
+    "output_db": -8.0
+  },
+  "Chapel - Warm": {
+    "target": -2,
+    "before": 21.949934711423165,
+    "after": -1.9031654516685674,
+    "wet_only": -2.267990875862454,
+    "early_db": -18.095778972573875,
+    "direct_db": -34.68471447456223,
+    "late_db": 0.0,
+    "output_db": -8.0
+  },
+  "Church - Clear": {
+    "target": -1,
+    "before": 19.741926675990996,
+    "after": -0.9886605080156092,
+    "wet_only": -3.7840130152719214,
+    "early_db": -11.591667198714957,
+    "direct_db": -24.00953378012473,
+    "late_db": 0.0,
+    "output_db": -0.5
+  },
+  "Church - Neutral": {
+    "target": -3,
+    "before": 17.626700407411192,
+    "after": -2.984729602018756,
+    "wet_only": -4.966577536289967,
+    "early_db": -13.416060407817282,
+    "direct_db": -24.86682079206188,
+    "late_db": 0.0,
+    "output_db": -6.0
+  },
+  "Church - Warm": {
+    "target": -5,
+    "before": 18.21792193718418,
+    "after": -4.970580752388121,
+    "wet_only": -6.084293639332852,
+    "early_db": -17.20102216431977,
+    "direct_db": -29.62600944529657,
+    "late_db": 0.0,
+    "output_db": -6.0
+  },
+  "Concert Hall - Clear": {
+    "target": 3,
+    "before": 25.037494790688847,
+    "after": 3.0116532110677414,
+    "wet_only": 0.1150584379918097,
+    "early_db": -12.233016915784821,
+    "direct_db": -25.20960552114509,
+    "late_db": 0.0,
+    "output_db": 7.5
+  },
+  "Concert Hall - Neutral": {
+    "target": 1,
+    "before": 23.191862612204414,
+    "after": 1.01510972401059,
+    "wet_only": -1.1342992289384382,
+    "early_db": -14.225784546803494,
+    "direct_db": -26.215680878416066,
+    "late_db": 0.0,
+    "output_db": 2.0
+  },
+  "Concert Hall - Warm": {
+    "target": -1,
+    "before": 24.137704743782862,
+    "after": -0.9746185578740703,
+    "wet_only": -2.3592123759413384,
+    "early_db": -17.913958864382824,
+    "direct_db": -30.794242575805875,
+    "late_db": 0.0,
+    "output_db": 0.0
+  },
+  "Large Hall - Clear": {
+    "target": 1,
+    "before": 19.418790520153102,
+    "after": 1.0105106150153371,
+    "wet_only": -1.8865117881789852,
+    "early_db": -11.621630279293507,
+    "direct_db": -22.74045641986228,
+    "late_db": 0.0,
+    "output_db": 3.0
+  },
+  "Large Hall - Neutral": {
+    "target": -1,
+    "before": 17.60926290575083,
+    "after": -0.9864502369999019,
+    "wet_only": -3.16652284103962,
+    "early_db": -13.646001057705659,
+    "direct_db": -23.767769565384697,
+    "late_db": 0.0,
+    "output_db": -0.5
+  },
+  "Large Hall - Warm": {
+    "target": -3,
+    "before": 18.233079558990855,
+    "after": -2.9772953839216667,
+    "wet_only": -4.410160414612651,
+    "early_db": -17.367155641076806,
+    "direct_db": -28.357746332553166,
+    "late_db": 0.0,
+    "output_db": -1.0
+  },
+  "Small Room - Clear": {
+    "target": 14,
+    "before": 42.99405872989236,
+    "after": 14.012818220606622,
+    "wet_only": 10.537726954429838,
+    "early_db": -7.95865531470701,
+    "direct_db": -31.37854021314901,
+    "late_db": 0.0,
+    "output_db": 4.5
+  },
+  "Small Room - Neutral": {
+    "target": 12,
+    "before": 39.676682397541214,
+    "after": 12.014315353757496,
+    "wet_only": 9.148874279560456,
+    "early_db": -8.38064163065168,
+    "direct_db": -30.736570154212338,
+    "late_db": 0.0,
+    "output_db": -2.5
+  },
+  "Small Room - Warm": {
+    "target": 10,
+    "before": 40.915661646231705,
+    "after": 10.042282891468894,
+    "wet_only": 9.059903765792688,
+    "early_db": -12.37957374549508,
+    "direct_db": -38.04547744660041,
+    "late_db": 0.0,
+    "output_db": -1.0
+  },
+  "Studio - Clear": {
+    "target": 20,
+    "before": 56.93297029338582,
+    "after": 20.02031117944066,
+    "wet_only": 17.4664896743586,
+    "early_db": -10.154212683637422,
+    "direct_db": -40.133031893725494,
+    "late_db": 0.0,
+    "output_db": 12.0
+  },
+  "Studio - Neutral": {
+    "target": 18,
+    "before": 52.98446751303761,
+    "after": 18.018163196884537,
+    "wet_only": 15.284155966555861,
+    "early_db": -9.826713128758241,
+    "direct_db": -37.71245041683487,
+    "late_db": 0.0,
+    "output_db": 5.5
+  },
+  "Studio - Warm": {
+    "target": 16,
+    "before": 52.13181844361041,
+    "after": 16.028225240104305,
+    "wet_only": 14.27473202977861,
+    "early_db": -12.157501580209466,
+    "direct_db": -41.67164223756523,
+    "late_db": 0.0,
+    "output_db": 5.5
+  }
+}

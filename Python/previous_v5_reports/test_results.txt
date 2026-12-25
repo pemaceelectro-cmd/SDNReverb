@@ -1,0 +1,11 @@
+6 nodes / 2 channels: 18.5x realtime; block equivalence OK
+6 nodes / 6 channels: 15.2x realtime; block equivalence OK
+6 nodes / 8 channels: 13.9x realtime; block equivalence OK
+8 nodes / 2 channels: 7.3x realtime; block equivalence OK
+8 nodes / 6 channels: 9.1x realtime; block equivalence OK
+8 nodes / 8 channels: 8.0x realtime; block equivalence OK
+12 nodes / 2 channels: 4.7x realtime; block equivalence OK
+12 nodes / 6 channels: 4.1x realtime; block equivalence OK
+12 nodes / 8 channels: 4.0x realtime; block equivalence OK
+24-bit export: 9 combinations OK
+Calibration: [0.721 0.682 0.701 0.706 0.695 0.667 0.642 0.553]

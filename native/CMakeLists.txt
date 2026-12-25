@@ -1,0 +1,41 @@
+cmake_minimum_required(VERSION 3.20)
+project(SDNReverb VERSION 1.1.0 LANGUAGES C CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(IPLUG2_DIR "$ENV{IPLUG2_DIR}" CACHE PATH "iPlug2 checkout")
+option(IPLUG_DEPLOY_PLUGINS "Install to system folders" OFF)
+include("${IPLUG2_DIR}/iPlug2.cmake")
+find_package(iPlug2 REQUIRED)
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+file(GLOB presets CONFIGURE_DEPENDS ../Python/presets/*.json)
+set(bank "${CMAKE_CURRENT_BINARY_DIR}/Bank.cpp")
+add_custom_command(OUTPUT "${bank}"
+  COMMAND Python3::Interpreter -B "${CMAKE_CURRENT_SOURCE_DIR}/generate.py" "${bank}"
+  DEPENDS generate.py ${presets}
+  VERBATIM)
+add_library(rooms STATIC Design.cpp "${bank}")
+target_include_directories(rooms PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+iplug_add_plugin(SDNReverb FORMATS APP VST3 CLAP
+  SOURCES SDNReverb.cpp SDNReverb.h resources/resource.h
+  RESOURCES resources/fonts/Roboto-Regular.ttf
+  LINK rooms)
+enable_testing()
+add_executable(check_sdn check.cpp)
+target_link_libraries(check_sdn PRIVATE rooms)
+add_test(NAME impulse COMMAND check_sdn)
+# The Windows linker also emits .exp files, which must be unique per format.
+if(WIN32)
+  set_target_properties(SDNReverb-clap PROPERTIES ARCHIVE_OUTPUT_NAME SDNReverbCLAP)
+endif()
+add_executable(test_files test_files.cpp)
+target_link_libraries(test_files PRIVATE rooms)
+add_test(NAME files_and_calibration COMMAND test_files)
+if(WIN32)
+  add_executable(test_clap test_clap.cpp)
+  target_include_directories(test_clap PRIVATE "${IPLUG2_DIR}/Dependencies/IPlug/CLAP_SDK/include")
+  add_test(NAME clap_layouts COMMAND test_clap $<TARGET_FILE:SDNReverb-clap>)
+endif()
+if(WIN32)
+  add_executable(test_vst test_vst.cpp)
+  target_include_directories(test_vst PRIVATE "${IPLUG2_DIR}/Dependencies/IPlug/VST3_SDK")
+  add_test(NAME vst_layouts COMMAND test_vst $<TARGET_FILE:SDNReverb-vst3>)
+endif()

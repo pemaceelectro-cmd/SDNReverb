@@ -1,0 +1,722 @@
+{
+  "Cathedral - Clear": {
+    "target": [
+      4.3056,
+      4.5816,
+      4.968,
+      5.52,
+      5.52,
+      5.4648,
+      2.6496,
+      1.2144
+    ],
+    "measured": [
+      4.3438,
+      4.5188,
+      5.0484,
+      5.3189,
+      5.6117,
+      5.3129,
+      2.9432,
+      1.2169
+    ],
+    "bass_ratio": 0.875270055476299,
+    "high_ratio": 0.38058739104923023,
+    "max_relative_error": 0.11079145772001597,
+    "median_relative_error": 0.016396420600510053,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Cathedral - Neutral": {
+    "target": [
+      6.18,
+      6.24,
+      6.12,
+      6.0,
+      6.0,
+      5.7,
+      2.52,
+      1.08
+    ],
+    "measured": [
+      6.2587,
+      6.1965,
+      6.4087,
+      6.0396,
+      6.0536,
+      5.3884,
+      2.9213,
+      1.1505
+    ],
+    "bass_ratio": 1.0423484163004866,
+    "high_ratio": 0.33670583342878263,
+    "max_relative_error": 0.1592387049459576,
+    "median_relative_error": 0.029958478610620398,
+    "iterations_tested": 3,
+    "selected_iteration": 2,
+    "valid_bands": 8,
+    "at_scale_limit": true
+  },
+  "Cathedral - Warm": {
+    "target": [
+      7.32,
+      7.68,
+      7.02,
+      6.0,
+      6.0,
+      4.92,
+      1.98,
+      0.78
+    ],
+    "measured": [
+      7.5121,
+      7.8425,
+      7.5044,
+      6.2635,
+      5.8772,
+      4.6429,
+      2.455,
+      1.0289
+    ],
+    "bass_ratio": 1.264091598372593,
+    "high_ratio": 0.2869604529508831,
+    "max_relative_error": 0.3190987122158444,
+    "median_relative_error": 0.05011469855117301,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": true
+  },
+  "Chamber - Clear": {
+    "target": [
+      1.0764,
+      1.1454,
+      1.242,
+      1.38,
+      1.38,
+      1.3662,
+      1.2696,
+      1.0074
+    ],
+    "measured": [
+      0.9846,
+      1.0944,
+      1.1476,
+      1.3005,
+      1.3518,
+      1.3066,
+      1.0702,
+      0.7228
+    ],
+    "bass_ratio": 0.8452869532400034,
+    "high_ratio": 0.6760086076393239,
+    "max_relative_error": 0.2825446427681759,
+    "median_relative_error": 0.06680258921482152,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Chamber - Neutral": {
+    "target": [
+      1.545,
+      1.56,
+      1.53,
+      1.5,
+      1.5,
+      1.425,
+      1.185,
+      0.825
+    ],
+    "measured": [
+      1.5421,
+      1.5469,
+      1.3921,
+      1.4532,
+      1.4388,
+      1.367,
+      1.056,
+      0.6615
+    ],
+    "bass_ratio": 1.0162226851216214,
+    "high_ratio": 0.5938933579230502,
+    "max_relative_error": 0.19814982610972875,
+    "median_relative_error": 0.040737175391853564,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Chamber - Warm": {
+    "target": [
+      1.83,
+      1.92,
+      1.755,
+      1.5,
+      1.5,
+      1.23,
+      0.885,
+      0.525
+    ],
+    "measured": [
+      1.833,
+      1.9098,
+      1.6442,
+      1.5577,
+      1.5005,
+      1.2682,
+      0.8206,
+      0.4518
+    ],
+    "bass_ratio": 1.1621091602992586,
+    "high_ratio": 0.4160488376613691,
+    "max_relative_error": 0.13949479461614156,
+    "median_relative_error": 0.034762588706829245,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Chapel - Clear": {
+    "target": [
+      1.5787,
+      1.6799,
+      1.8216,
+      2.024,
+      2.024,
+      2.0038,
+      1.8621,
+      1.4775
+    ],
+    "measured": [
+      1.5378,
+      1.7123,
+      1.7668,
+      1.9839,
+      2.0207,
+      1.8943,
+      1.5377,
+      0.944
+    ],
+    "bass_ratio": 0.8687599593236968,
+    "high_ratio": 0.6197009152614826,
+    "max_relative_error": 0.3610927344719871,
+    "median_relative_error": 0.028002332504410365,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Chapel - Neutral": {
+    "target": [
+      2.266,
+      2.288,
+      2.244,
+      2.2,
+      2.2,
+      2.09,
+      1.738,
+      1.21
+    ],
+    "measured": [
+      2.2268,
+      2.3098,
+      2.2057,
+      2.185,
+      2.1596,
+      1.9776,
+      1.5018,
+      0.8662
+    ],
+    "bass_ratio": 1.0393423864671039,
+    "high_ratio": 0.5450455150091844,
+    "max_relative_error": 0.2841116210924257,
+    "median_relative_error": 0.017837875617578602,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Chapel - Warm": {
+    "target": [
+      2.684,
+      2.816,
+      2.574,
+      2.2,
+      2.2,
+      1.804,
+      1.298,
+      0.77
+    ],
+    "measured": [
+      2.6446,
+      2.7998,
+      2.5656,
+      2.2907,
+      2.2842,
+      1.972,
+      1.2756,
+      0.6166
+    ],
+    "bass_ratio": 1.1727850748949162,
+    "high_ratio": 0.4136031039746768,
+    "max_relative_error": 0.19925659590702216,
+    "median_relative_error": 0.027754648361119794,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Church - Clear": {
+    "target": [
+      2.8704,
+      3.0544,
+      3.312,
+      3.68,
+      3.68,
+      3.6432,
+      3.22,
+      1.932
+    ],
+    "measured": [
+      2.772,
+      2.9383,
+      3.2588,
+      3.5724,
+      3.7855,
+      3.7985,
+      2.9586,
+      1.4198
+    ],
+    "bass_ratio": 0.8422502644271899,
+    "high_ratio": 0.595063892782103,
+    "max_relative_error": 0.26512633922698225,
+    "median_relative_error": 0.03614814821236856,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Church - Neutral": {
+    "target": [
+      4.12,
+      4.16,
+      4.08,
+      4.0,
+      4.0,
+      3.8,
+      3.16,
+      2.1
+    ],
+    "measured": [
+      4.0241,
+      4.2223,
+      4.0387,
+      3.9821,
+      3.9563,
+      3.6582,
+      2.7326,
+      1.4429
+    ],
+    "bass_ratio": 1.040640440453025,
+    "high_ratio": 0.5259973641716607,
+    "max_relative_error": 0.31289139399776555,
+    "median_relative_error": 0.019126656090470984,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Church - Warm": {
+    "target": [
+      4.88,
+      5.12,
+      4.68,
+      4.0,
+      4.0,
+      3.28,
+      2.36,
+      1.4
+    ],
+    "measured": [
+      4.7145,
+      5.1004,
+      4.5227,
+      4.0906,
+      4.1221,
+      3.6147,
+      2.3041,
+      1.0471
+    ],
+    "bass_ratio": 1.1717260357723076,
+    "high_ratio": 0.4080472181042763,
+    "max_relative_error": 0.25206593460863325,
+    "median_relative_error": 0.032072679714800933,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Concert Hall - Clear": {
+    "target": [
+      1.3276,
+      1.4127,
+      1.5318,
+      1.702,
+      1.702,
+      1.685,
+      1.5658,
+      1.2425
+    ],
+    "measured": [
+      1.3493,
+      1.3827,
+      1.5371,
+      1.6548,
+      1.6875,
+      1.6434,
+      1.4164,
+      0.9424
+    ],
+    "bass_ratio": 0.8735800127655637,
+    "high_ratio": 0.705728179373343,
+    "max_relative_error": 0.2415307917583025,
+    "median_relative_error": 0.0229480860279222,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Concert Hall - Neutral": {
+    "target": [
+      1.9055,
+      1.924,
+      1.887,
+      1.85,
+      1.85,
+      1.7575,
+      1.4615,
+      1.0175
+    ],
+    "measured": [
+      1.9672,
+      1.8349,
+      1.9017,
+      1.8307,
+      1.8161,
+      1.7383,
+      1.3812,
+      0.8312
+    ],
+    "bass_ratio": 1.0246294805483764,
+    "high_ratio": 0.6066770289817336,
+    "max_relative_error": 0.18309285736717762,
+    "median_relative_error": 0.025358060818095995,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Concert Hall - Warm": {
+    "target": [
+      2.257,
+      2.368,
+      2.1645,
+      1.85,
+      1.85,
+      1.517,
+      1.0915,
+      0.6475
+    ],
+    "measured": [
+      2.1985,
+      2.1659,
+      2.1364,
+      1.8604,
+      1.799,
+      1.622,
+      1.1331,
+      0.5389
+    ],
+    "bass_ratio": 1.1756730493736958,
+    "high_ratio": 0.4569079494909416,
+    "max_relative_error": 0.16766459957439106,
+    "median_relative_error": 0.03283149745694919,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Large Hall - Clear": {
+    "target": [
+      1.8658,
+      1.9854,
+      2.1528,
+      2.392,
+      2.392,
+      2.3681,
+      2.2006,
+      1.7462
+    ],
+    "measured": [
+      1.7761,
+      2.0345,
+      2.1418,
+      2.343,
+      2.3876,
+      2.3347,
+      1.9199,
+      1.2377
+    ],
+    "bass_ratio": 0.8828267743125539,
+    "high_ratio": 0.6674922660262672,
+    "max_relative_error": 0.2911894124146649,
+    "median_relative_error": 0.02262291862532556,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Large Hall - Neutral": {
+    "target": [
+      2.678,
+      2.704,
+      2.652,
+      2.6,
+      2.6,
+      2.47,
+      2.054,
+      1.43
+    ],
+    "measured": [
+      2.5564,
+      2.7706,
+      2.6244,
+      2.5525,
+      2.5556,
+      2.4583,
+      1.8667,
+      1.0857
+    ],
+    "bass_ratio": 1.0561535261761823,
+    "high_ratio": 0.5779729132504243,
+    "max_relative_error": 0.2407966361776267,
+    "median_relative_error": 0.021450777617172068,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Large Hall - Warm": {
+    "target": [
+      3.172,
+      3.328,
+      3.042,
+      2.6,
+      2.6,
+      2.132,
+      1.534,
+      0.91
+    ],
+    "measured": [
+      3.0557,
+      3.3911,
+      3.0069,
+      2.647,
+      2.574,
+      2.3387,
+      1.5255,
+      0.729
+    ],
+    "bass_ratio": 1.2254519537837905,
+    "high_ratio": 0.43182144242980985,
+    "max_relative_error": 0.19886141246981093,
+    "median_relative_error": 0.01853388147686985,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Small Room - Clear": {
+    "target": [
+      0.3947,
+      0.42,
+      0.4554,
+      0.506,
+      0.506,
+      0.5009,
+      0.4655,
+      0.3694
+    ],
+    "measured": [
+      0.3906,
+      0.42,
+      0.4489,
+      0.4866,
+      0.4932,
+      0.4932,
+      0.4324,
+      0.3249
+    ],
+    "bass_ratio": 0.8868425492203819,
+    "high_ratio": 0.7729278558016227,
+    "max_relative_error": 0.12037801023369832,
+    "median_relative_error": 0.020354151911994967,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Small Room - Neutral": {
+    "target": [
+      0.5665,
+      0.572,
+      0.561,
+      0.55,
+      0.55,
+      0.5225,
+      0.4345,
+      0.3025
+    ],
+    "measured": [
+      0.5383,
+      0.5825,
+      0.5556,
+      0.5287,
+      0.5343,
+      0.5276,
+      0.4296,
+      0.2926
+    ],
+    "bass_ratio": 1.0705597852456166,
+    "high_ratio": 0.6793539420707557,
+    "max_relative_error": 0.04981740082146524,
+    "median_relative_error": 0.02342069950137643,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Small Room - Warm": {
+    "target": [
+      0.671,
+      0.704,
+      0.6435,
+      0.55,
+      0.55,
+      0.451,
+      0.3245,
+      0.1925
+    ],
+    "measured": [
+      0.6827,
+      0.6951,
+      0.649,
+      0.5494,
+      0.56,
+      0.4974,
+      0.3311,
+      0.2087
+    ],
+    "bass_ratio": 1.211632409703096,
+    "high_ratio": 0.48656141493887134,
+    "max_relative_error": 0.1028445069676791,
+    "median_relative_error": 0.017770035511231352,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": true
+  },
+  "Studio - Clear": {
+    "target": [
+      0.2293,
+      0.244,
+      0.2646,
+      0.294,
+      0.294,
+      0.2911,
+      0.2705,
+      0.2146
+    ],
+    "measured": [
+      0.2463,
+      0.2142,
+      0.2796,
+      0.247,
+      0.305,
+      0.2908,
+      0.2621,
+      0.2009
+    ],
+    "bass_ratio": 0.894665195099128,
+    "high_ratio": 0.8386896197026977,
+    "max_relative_error": 0.1599122156058449,
+    "median_relative_error": 0.06032189651404746,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Studio - Neutral": {
+    "target": [
+      0.3296,
+      0.3328,
+      0.3264,
+      0.32,
+      0.32,
+      0.304,
+      0.2528,
+      0.176
+    ],
+    "measured": [
+      0.3211,
+      0.3251,
+      0.3402,
+      0.2943,
+      0.3373,
+      0.3057,
+      0.2562,
+      0.1678
+    ],
+    "bass_ratio": 1.0532528858343704,
+    "high_ratio": 0.6712733224331352,
+    "max_relative_error": 0.08018357595796777,
+    "median_relative_error": 0.034084180866513714,
+    "iterations_tested": 3,
+    "selected_iteration": 3,
+    "valid_bands": 8,
+    "at_scale_limit": false
+  },
+  "Studio - Warm": {
+    "target": [
+      0.3904,
+      0.4096,
+      0.3744,
+      0.32,
+      0.32,
+      0.2624,
+      0.1888,
+      0.112
+    ],
+    "measured": [
+      0.3723,
+      0.4025,
+      0.3871,
+      0.3207,
+      0.3462,
+      0.2913,
+      0.2089,
+      0.109
+    ],
+    "bass_ratio": 1.184048199870129,
+    "high_ratio": 0.4766918038302506,
+    "max_relative_error": 0.1100746310963161,
+    "median_relative_error": 0.040174553717931105,
+    "iterations_tested": 3,
+    "selected_iteration": 1,
+    "valid_bands": 8,
+    "at_scale_limit": true
+  }
+}

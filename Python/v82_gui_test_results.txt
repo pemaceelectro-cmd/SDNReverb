@@ -1,0 +1,2 @@
+Advanced window: 793 633
+PASS: numeric validation, decimal comma, bidirectional synchronization, dialog lifecycle, 24 presets

@@ -1,0 +1,146 @@
+{
+  "Cathedral - Clear": {
+    "v6_mixing_s": 0.57,
+    "v7_mixing_s": 0.33,
+    "v6_ned_500ms": 0.7886924966720146,
+    "v7_ned_500ms": 0.9659636509708232
+  },
+  "Cathedral - Neutral": {
+    "v6_mixing_s": 0.55,
+    "v7_mixing_s": 0.31,
+    "v6_ned_500ms": 0.8034650928635818,
+    "v7_ned_500ms": 0.9749913486434477
+  },
+  "Cathedral - Warm": {
+    "v6_mixing_s": 0.55,
+    "v7_mixing_s": 0.29,
+    "v6_ned_500ms": 0.8198790886319901,
+    "v7_ned_500ms": 0.9922260442002764
+  },
+  "Chamber - Clear": {
+    "v6_mixing_s": 0.19,
+    "v7_mixing_s": 0.09,
+    "v6_ned_500ms": 1.0094607397571052,
+    "v7_ned_500ms": 1.1161517122517584
+  },
+  "Chamber - Neutral": {
+    "v6_mixing_s": 0.19,
+    "v7_mixing_s": 0.09,
+    "v6_ned_500ms": 1.049675029389705,
+    "v7_ned_500ms": 1.1407727059043706
+  },
+  "Chamber - Warm": {
+    "v6_mixing_s": 0.19,
+    "v7_mixing_s": 0.09,
+    "v6_ned_500ms": 1.1218966107707011,
+    "v7_ned_500ms": 1.1309243084433256
+  },
+  "Chapel - Clear": {
+    "v6_mixing_s": 0.21,
+    "v7_mixing_s": 0.09,
+    "v6_ned_500ms": 0.9643222513939824,
+    "v7_ned_500ms": 1.0209505367949907
+  },
+  "Chapel - Neutral": {
+    "v6_mixing_s": 0.21,
+    "v7_mixing_s": 0.09,
+    "v6_ned_500ms": 1.0020744416613214,
+    "v7_ned_500ms": 1.0463922302360236
+  },
+  "Chapel - Warm": {
+    "v6_mixing_s": 0.17,
+    "v7_mixing_s": 0.09,
+    "v6_ned_500ms": 1.033261033621297,
+    "v7_ned_500ms": 1.0578820272739091
+  },
+  "Church - Clear": {
+    "v6_mixing_s": 0.33,
+    "v7_mixing_s": 0.19,
+    "v6_ned_500ms": 1.0225919363718317,
+    "v7_ned_500ms": 0.9823776467392314
+  },
+  "Church - Neutral": {
+    "v6_mixing_s": 0.43,
+    "v7_mixing_s": 0.19,
+    "v6_ned_500ms": 1.009460739757105,
+    "v7_ned_500ms": 0.9987916425076397
+  },
+  "Church - Warm": {
+    "v6_mixing_s": 0.27,
+    "v7_mixing_s": 0.19,
+    "v6_ned_500ms": 1.023412636160252,
+    "v7_ned_500ms": 1.0028951414497416
+  },
+  "Concert Hall - Clear": {
+    "v6_mixing_s": 0.39,
+    "v7_mixing_s": 0.19,
+    "v6_ned_500ms": 1.0307989342560357,
+    "v7_ned_500ms": 0.9946881435655376
+  },
+  "Concert Hall - Neutral": {
+    "v6_mixing_s": 0.39,
+    "v7_mixing_s": 0.19,
+    "v6_ned_500ms": 1.033261033621297,
+    "v7_ned_500ms": 1.0480336298128643
+  },
+  "Concert Hall - Warm": {
+    "v6_mixing_s": 0.25,
+    "v7_mixing_s": 0.17,
+    "v6_ned_500ms": 1.0390059321402396,
+    "v7_ned_500ms": 1.0439301308707623
+  },
+  "Large Hall - Clear": {
+    "v6_mixing_s": 0.43,
+    "v7_mixing_s": 0.21,
+    "v6_ned_500ms": 0.955294553721358,
+    "v7_ned_500ms": 1.001253741872901
+  },
+  "Large Hall - Neutral": {
+    "v6_mixing_s": 0.43,
+    "v7_mixing_s": 0.21,
+    "v6_ned_500ms": 0.9782741477971295,
+    "v7_ned_500ms": 0.9758120484318682
+  },
+  "Large Hall - Warm": {
+    "v6_mixing_s": 0.33,
+    "v7_mixing_s": 0.21,
+    "v6_ned_500ms": 0.9971502429307988,
+    "v7_ned_500ms": 0.9766327482202886
+  },
+  "Small Room - Clear": {
+    "v6_mixing_s": 0.27,
+    "v7_mixing_s": 0.11,
+    "v6_ned_500ms": 1.0488543296012849,
+    "v7_ned_500ms": 0.95939805266346
+  },
+  "Small Room - Neutral": {
+    "v6_mixing_s": 0.15,
+    "v7_mixing_s": 0.11,
+    "v6_ned_500ms": 1.4198106339673104,
+    "v7_ned_500ms": 1.4567421244462286
+  },
+  "Small Room - Warm": {
+    "v6_mixing_s": 0.23,
+    "v7_mixing_s": 0.07,
+    "v6_ned_500ms": 1.1768834965948687,
+    "v7_ned_500ms": 1.2450015790337627
+  },
+  "Studio - Clear": {
+    "v6_mixing_s": 0.27,
+    "v7_mixing_s": 0.15,
+    "v6_ned_500ms": 0.8921006700129862,
+    "v7_ned_500ms": 0.9208251626077006
+  },
+  "Studio - Neutral": {
+    "v6_mixing_s": 0.11,
+    "v7_mixing_s": 0.07,
+    "v6_ned_500ms": 1.3746721456041877,
+    "v7_ned_500ms": 1.1571867016727788
+  },
+  "Studio - Warm": {
+    "v6_mixing_s": 0.11,
+    "v7_mixing_s": 0.07,
+    "v6_ned_500ms": 0.9881225452581743,
+    "v7_ned_500ms": 1.1678557989222442
+  }
+}

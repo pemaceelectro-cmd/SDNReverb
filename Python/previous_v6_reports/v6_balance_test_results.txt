@@ -1,0 +1,4 @@
+Studio - Neutral 18.018 dB; rendered C80 and component model agree
+Concert Hall - Neutral 1.015 dB; rendered C80 and component model agree
+Cathedral - Neutral -4.989 dB; rendered C80 and component model agree
+24 factory targets, 8 spectral/temporal orderings, energy split, parameter validation and smoothing passed.
